@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/tulibraries/cob_az_index.git
-  revision: 7ac3437955a9514e9b536557e07411fc819a72f0
+  revision: ba69a6c8f2e883795334ead31b11574a743c3b35
   branch: main
   specs:
     cob_az_index (0.1.0)
@@ -30,12 +30,12 @@ GEM
     bigdecimal (4.1.3)
     builder (3.3.0)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     csv (3.3.7)
     deprecation (1.1.0)
       activesupport
     diff-lcs (1.6.2)
-    domain_name (0.7.20261031)
+    domain_name (0.7.20261117)
     dot-properties (0.1.4)
       bundler (>= 2.2.33)
     drb (2.2.3)
@@ -49,28 +49,28 @@ GEM
       ostruct
     hashie (5.2.0)
       logger
-    http-2 (1.3.0)
-    http (6.0.4)
+    http-2 (1.3.1)
+    http (6.0.5)
       http-cookie (~> 1.0)
       llhttp (~> 0.6.1)
     http-cookie (1.1.6)
       domain_name (~> 0.5)
-    httparty (0.24.3)
+    httparty (0.25.1)
       csv
       mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
-    httpclient (2.10.0)
+    httpclient (2.11.0)
       mutex_m
-    httpx (1.9.0)
-      http-2 (>= 1.2.0)
+    httpx (1.9.3)
+      http-2 (>= 1.3.1)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    json (3.1.0)
+    json (3.2.0)
     jsonpath (1.1.5)
       multi_json
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
-    llhttp (0.6.2)
+    llhttp (0.6.3)
     logger (1.7.0)
     marc (1.4.0)
       nokogiri (~> 1.0)
@@ -124,7 +124,7 @@ GEM
     racc (1.8.1)
     rainbow (3.1.1)
     regexp_parser (2.13.4)
-    rexml (3.4.4)
+    rexml (3.4.5)
     rsolr (3.0.0)
       builder (>= 2.1.2)
       faraday (>= 1.0, < 3)
