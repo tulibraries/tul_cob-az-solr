@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/tulibraries/cob_az_index.git
-  revision: 404f4579eb98cab07dc210cbb93b34cfea7fa3e7
+  revision: f06e2d8ce3a6b6ac6527e3ddd4a4ff1fb8d97229
   branch: main
   specs:
     cob_az_index (0.1.0)
